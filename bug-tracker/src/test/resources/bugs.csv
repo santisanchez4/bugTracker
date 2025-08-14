@@ -1,0 +1,4 @@
+title,description,severity,storyPoints
+Login issue,Null pointer,HIGH,5
+UI bug,Button misaligned,MEDIUM,3
+Crash,IOException,CRITICAL,8
